@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAWFECT - Pet Care Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f7f7ef;
+            color: #333;
+        }
+
+        header {
+            background-color: #526b55;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #e5d7b8;
+        }
+
+        .hero {
+            min-height: 380px;
+            padding: 80px 8%;
+            background-color: #e5eadc;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .hero-content {
+            max-width: 550px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            color: #405a45;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .hero img {
+            width: 280px;
+            max-width: 100%;
+            border-radius: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #526b55;
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 7px;
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .btn:hover {
+            background-color: #354b39;
+        }
+
+        section {
+            padding: 55px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #405a45;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 22px;
+        }
+
+        .service-card {
+            background-color: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        .service-card h3 {
+            color: #526b55;
+            margin: 12px 0;
+        }
+
+        .service-card p {
+            line-height: 1.5;
+        }
+
+        .service-icon {
+            font-size: 38px;
+        }
+
+        .adoption {
+            background-color: #e5eadc;
+            text-align: center;
+        }
+
+        .adoption p {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .dashboard {
+            background-color: white;
+            border-radius: 12px;
+            max-width: 650px;
+            margin: auto;
+            padding: 25px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 18px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #405a45;
+        }
+
+        .pet-result {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #e5eadc;
+            border-radius: 8px;
+            display: none;
+        }
+
+        .reminder-list {
+            margin-top: 20px;
+            list-style: none;
+        }
+
+        .reminder-list li {
+            background-color: #e5eadc;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 6px;
+        }
+
+        footer {
+            background-color: #526b55;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 6px;
+                font-size: 13px;
+            }
+
+            .hero h2 {
+                font-size: 32px;
+            }
+
+            .hero {
+                padding: 55px 8%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🐾 PAWFECT</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#adoption">Adoption</a>
+            <a href="#dashboard">My Pets</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h2>Everything Your Pet Needs!</h2>
+
+            <p>
+                Welcome to PAWFECT. We make pet care simple and easy.
+                Explore our services, learn about pet adoption and
+                manage your pet's daily care in one place.
+            </p>
+
+            <a href="#services" class="btn">Explore Services</a>
+        </div>
+
+        <img
+            src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=600"
+            alt="Cute dog"
+        >
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">Our Services</h2>
+
+        <div class="services">
+
+            <div class="service-card">
+                <div class="service-icon">🛁</div>
+                <h3>Pet Grooming</h3>
+                <p>Keep your pet clean and comfortable with regular grooming.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🩺</div>
+                <h3>Vet Care</h3>
+                <p>Learn about regular health checkups and pet wellness.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🍖</div>
+                <h3>Pet Food</h3>
+                <p>Explore food and nutrition tips for your lovely pets.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🏠</div>
+                <h3>Pet Boarding</h3>
+                <p>Find helpful information about safe pet boarding.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Adoption Section -->
+    <section class="adoption" id="adoption">
+        <h2 class="section-title">Adopt a Pet</h2>
+
+        <p>
+            Give a loving home to a pet and make a new friend.
+            Every pet deserves care, love and happiness.
+        </p>
+
+        <a href="#dashboard" class="btn">Add Your Pet</a>
+    </section>
+
+    <!-- Pet Dashboard -->
+    <section id="dashboard">
+        <h2 class="section-title">My Pet Dashboard</h2>
+
+        <div class="dashboard">
+            <h3>Add Your Pet Details</h3>
+
+            <form id="petForm">
+                <label for="petName">Pet Name</label>
+                <input
+                    type="text"
+                    id="petName"
+                    placeholder="Enter pet name"
+                    required
+                >
+
+                <label for="petType">Pet Type</label>
+                <select id="petType" required>
+                    <option value="">Select pet type</option>
+                    <option>Dog</option>
+                    <option>Cat</option>
+                    <option>Bird</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="petAge">Pet Age</label>
+                <input
+                    type="number"
+                    id="petAge"
+                    placeholder="Enter pet age"
+                    min="0"
+                    required
+                >
+
+                <button type="submit" class="btn">Save Pet Details</button>
+            </form>
+
+            <div class="pet-result" id="petResult"></div>
+
+            <hr style="margin: 25px 0;">
+
+            <h3>Add Care Reminder</h3>
+
+            <form id="reminderForm">
+                <label for="reminder">Reminder Details</label>
+                <input
+                    type="text"
+                    id="reminder"
+                    placeholder="Example: Give food at 8 AM"
+                    required
+                >
+
+                <button type="submit" class="btn">Add Reminder</button>
+            </form>
+
+            <ul class="reminder-list" id="reminderList"></ul>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 PAWFECT | Made with ❤️ for Pet Lovers</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Save pet details
+        document.getElementById("petForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            let name = document.getElementById("petName").value;
+            let type = document.getElementById("petType").value;
+            let age = document.getElementById("petAge").value;
+
+            let result = document.getElementById("petResult");
+
+            result.style.display = "block";
+            result.innerHTML =
+                "<h3>🐾 Your Pet Profile</h3>" +
+                "<p><strong>Name:</strong> " + name + "</p>" +
+                "<p><strong>Type:</strong> " + type + "</p>" +
+                "<p><strong>Age:</strong> " + age + " years</p>";
+
+            document.getElementById("petForm").reset();
+        });
+
+        // Add care reminder
+        document.getElementById("reminderForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            let reminder = document.getElementById("reminder").value;
+
+            let list = document.getElementById("reminderList");
+
+            let item = document.createElement("li");
+            item.textContent = "🐾 " + reminder;
+
+            list.appendChild(item);
+
+            document.getElementById("reminderForm").reset();
+        });
+    </script>
+
+</body>
+</html>
